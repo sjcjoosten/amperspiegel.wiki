@@ -1,0 +1,1 @@
+To add tests, simply add a `.test` file in the `test/` directory, and run `rebuild_tests.sh` (from that same directory). Every time the output of a test changes, Travis will fail. After checking that the change is desired, run `rebuild_tests.sh` and commit the changed `.result` and `.err` files.
